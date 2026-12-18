@@ -1,0 +1,12 @@
+column,lower_bound,upper_bound,outlier_count
+age,8.0,64.0,475
+annual_income_inr,-19308.0,129908.0,4646
+account_tenure_months,-36.0,108.0,0
+monthly_transactions,0.0,16.0,1110
+monthly_spend_inr,-170.39749999999992,1681.7224999999999,2920
+average_balance_inr,-2891.213749999998,18853.176249999997,6293
+failed_payments_6m,-1.5,2.5,1854
+support_tickets_6m,-1.5,2.5,3043
+days_since_last_login,-7.5,28.5,2934
+has_savings_goal,-1.5,2.5,0
+auto_save_enabled,-1.5,2.5,0
