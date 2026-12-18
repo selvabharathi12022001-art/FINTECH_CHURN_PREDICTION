@@ -1,6 +1,6 @@
 # FinTech Customer Churn Prediction
 
-Developed by Selvabharathi
+Developed by Selvabharathi S
 
 ## Project Objective
 To predict customer churn within 90 days using
